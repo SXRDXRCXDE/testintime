@@ -1,0 +1,654 @@
+{
+    "nav": {
+        "services": "Služby",
+        "cases": "Projekty",
+        "process": "Proces",
+        "reviews": "Recenze",
+        "about": "O nás",
+        "contact": "Probrat projekt"
+    },
+    "hero": {
+        "studio": "Digitální studio",
+        "title1": "Proměňujeme chaos",
+        "title2": "ve funkční",
+        "title3": "digitální systém",
+        "description": "Pro malé a střední podniky: rychle navrhujeme a spouštíme digitální produkty (weby, aplikace a chatboty), které optimalizují práci a zvyšují produktivitu.",
+        "ctaPrimary": "Spočítat cenu online",
+        "ctaSecondary": "Podívejte se, jak optimalizujeme podnikání"
+    },
+    "services": {
+        "tag": "Služby",
+        "title": "Kompletní cyklus vývoje digitálních produktů",
+        "items": [
+            {
+                "title": "Weby",
+                "desc": "Firemní weby, landing page a e-shopy s moderním designem a rychlým načítáním"
+            },
+            {
+                "title": "Aplikace",
+                "desc": "Mobilní a webové aplikace pro iOS, Android a prohlížeče s intuitivním rozhraním"
+            },
+            {
+                "title": "Chatboti",
+                "desc": "Chytří boti pro Telegram, WhatsApp a další platformy pro automatizaci komunikace"
+            }
+        ]
+    },
+    "cases": {
+        "tag": "Projekty",
+        "title": "Jak řešíme úkoly",
+        "button": "Všechny projekty",
+        "more": "Více informací",
+        "items": [
+            {
+                "id": "e-agent",
+                "title": "E-Agent",
+                "cat": "Automatizace distribuce",
+                "res": "Kontrola 100%",
+                "fullDescription": "E-Agent není jen nástroj pro objednávání. Je to operační systém pro distribuční firmu. Propojuje výrobce, obchody, sklady, řidiče a účetnictví do jednoho řízeného okruhu. Jeho hodnota nespočívá v 'hezkém rozhraní', ale v kontrole procesů, eliminaci manuálního chaosu a schopnosti škálovat bez ztráty kontroly.\n\nE-Agent proměňuje roztříštěné hovory, chaty a tabulky v transparentní systém: s jasnými skladovými zůstatky, fixními akcemi personálu, flexibilními cenami a předvídatelnou logistikou. Je to produkt pro ty, kteří chtějí řídit distribuci jako systém, namísto každodenního hašení operativních požárů.",
+                "challenges": [
+                    {
+                        "p": "Roztříštěná komunikace mezi prodejcem, výrobcem, skladem a řidičem",
+                        "s": "Jednotné pracovní prostředí, kde všichni účastníci pracují v jednom okruhu: objednávky, faktury, stavy, historie akcí."
+                    },
+                    {
+                        "p": "Chyby a ztráty kvůli manuálnímu objednávání (WhatsApp, hovory, Excel)",
+                        "s": "Standardized ordering in the app in a few clicks, without interpretations and 'human factor'."
+                    },
+                    {
+                        "p": "Absence transparentní kontroly skladových zásob",
+                        "s": "Online sledování zásob se synchronizací mezi skladem, řidiči a obchody."
+                    },
+                    {
+                        "p": "Pomalý a chybový příjem zboží ve skladu",
+                        "s": "Skenování čárových kódů pomocí kamery, okamžité přidání a ověření zboží bez ručního vyhledávání."
+                    },
+                    {
+                        "p": "Řidiči ztrácejí čas, pletou si objednávky a zákazníky",
+                        "s": "Samostatné rozhraní pro řidiče: mapa, seznam objednávek, zákazníci, geovyhledávání, skladové zásoby, kalkulačka dluhů."
+                    },
+                    {
+                        "p": "Chybějící kontrola nad činností personálu",
+                        "s": "Protokol aktivit a model přístupu založený na rolích: viditelnost toho, kdo co udělal, s možností omezit konkrétní funkce."
+                    },
+                    {
+                        "p": "Potíže s prací s různými typy zákazníků (soukromníci, obchody, restaurace, velkoobchod)",
+                        "s": "Flexibilní cenový systém umožňující neomezené cenové kategorie pro různé typy spotřebitelů."
+                    },
+                    {
+                        "p": "Mezera mezi operativou a účetnictvím",
+                        "s": "Integrace s chatboty, kteří automaticky odesílají objednávky a změny do účetních a skladových kanálů."
+                    },
+                    {
+                        "p": "Manuální práce s Excelem a 1C, duplikace dat",
+                        "s": "Obousměrná integrace s Excelem a 1C: příjem zboží, export reportů, generování faktur pro řidiče."
+                    },
+                    {
+                        "p": "Absence škálovatelného distribučního systému pro výrobce",
+                        "s": "E-Agent jako distribuční platforma kombinující správu produktů, objednávek, logistiky a zúčtování v jednom nástroji."
+                    }
+                ]
+            },
+            {
+                "id": "fabrico",
+                "title": "Fabrico",
+                "cat": "Automatizace ateliéru",
+                "res": "Růst loajality +60%",
+                "fullDescription": "Aplikace pro ateliér, která vnáší řád do objednávek. Vytváří transparentní prostředí pro interakci mezi klientem a mistrem: klienti mohou kdykoli vidět stav svých objednávek a účastnit se věrnostního programu, zatímco majitel získává plnou kontrolu nad termíny, frontou prací a detailním reportováním na jednom místě.",
+                "challenges": [
+                    {
+                        "p": "Chaos v evidenci objednávek a papírování",
+                        "s": "Jednotná digitální databáze všech objednávek s rychlým vyhledáváním a filtrováním."
+                    },
+                    {
+                        "p": "Klienti neustále volají, aby zjistili stav objednávky",
+                        "s": "Osobní účet klienta, kde se v reálném čase zobrazuje fáze připravenosti produktu."
+                    },
+                    {
+                        "p": "Potíže s udržením klientů a nedostatek marketingových nástrojů",
+                        "s": "Vestavěný věrnostní program se systémem bonusů a osobních nabídek."
+                    },
+                    {
+                        "p": "Problémy s kontrolou termínů a vytížením mistrů",
+                        "s": "Inteligentní řízení fronty prací a automatická upozornění na termíny."
+                    },
+                    {
+                        "p": "Nepochopení reálného zisku a efektivity podnikání",
+                        "s": "Modul analýzy a reportování, ukazující vytížení, tržby a oblíbené služby na jedno kliknutí."
+                    }
+                ]
+            },
+            {
+                "id": "prihlaseni",
+                "title": "Dotazník",
+                "cat": "Sociální výzkum",
+                "res": "Přesnost dat 100%",
+                "fullDescription": "Není to jen dotazníková aplikace, ale nástroj pro ochranu kvality dat. Umožňuje bezpečně provádět online i offline výzkumy díky principu 'jeden odkaz - jedna odpověď', který vylučuje spam a zkreslení výsledků. Průzkumy jsou dostupné přes QR kód bez instalace aplikací, výsledky se zaznamenávají okamžitě a exportují k analýze.",
+                "challenges": [
+                    {
+                        "p": "Online dotazníky lze snadno zaspamovat a zkreslit výsledky",
+                        "s": "Princip 'jeden odkaz - jedna odpověď': každý odkaz vede k unikátnímu listu a nelze jej použít znovu."
+                    },
+                    {
+                        "p": "Odkazy na dotazníky jsou nebezpečné při přeposílání třetím osobám",
+                        "s": "Izolované jednorázové dotazníky, které se neškálují a nekazí vzorek ani v případě úniku odkazu."
+                    },
+                    {
+                        "p": "Obtížné provádění průzkumů offline (ulice, akce)",
+                        "s": "Generování QR kódu za běhu, umožňující vyplnění dotazníku bez instalace aplikace."
+                    },
+                    {
+                        "p": "Nepohodlné pro respondenta - nutnost něco instalovat nebo registrovat",
+                        "s": "Webový průzkum přes QR kód, stačí fotoaparát telefonu a prohlížeč."
+                    },
+                    {
+                        "p": "Tazatel je nucen stát poblíž a čekat na konec dotazníku",
+                        "s": "Výsledek se zaznamenává od prvního kliknutí, do databáze se dostane i nedokončený dotazník."
+                    },
+                    {
+                        "p": "Poslední otázky v dotazníku zůstávají hromadně bez odpovědí",
+                        "s": "Randomizace pořadí otázek zajišťující rovnoměrné vyplnění celého dotazníku."
+                    },
+                    {
+                        "p": "Žádná flexibilita v typech otázek",
+                        "s": "Tvůrce dotazníků uvnitř aplikace: možnosti odpovědí, otevřené otázky, různé struktury."
+                    },
+                    {
+                        "p": "Obtížné sledování průběhu výzkumu v reálném čase",
+                        "s": "Průběžné výsledky přímo v aplikaci bez čekání na ukončení průzkumu."
+                    },
+                    {
+                        "p": "Manuální zpracování dat po sběru",
+                        "s": "Export odpovědí do Excelu pro analýzu, reporty a další zpracování."
+                    },
+                    {
+                        "p": "Žádný záložní scénář, pokud respondent nemá telefon",
+                        "s": "Možnost vyplnění dotazníku přímo přes aplikaci tazatele na místě."
+                    }
+                ]
+            },
+            {
+                "id": "kurochki_telegram_bot",
+                "title": "Kurochki Bot",
+                "cat": "E-commerce v Telegramu",
+                "res": "1.5k Aktivních uživatelů",
+                "fullDescription": "Není to jen Telegram bot pro přijímání objednávek, ale nástroj pro řízení operací doručení. Proměňuje chaotické zprávy zákazníků v strukturovaný tok objednávek, rozdělený podle dnů, řidičů a tras. Jeho hodnota nespočívá v tlačítkách a menu, ale v předvídatelnosti, plánování a omezení manuální práce.\n\nBot umožňuje sbírat objednávky předem, automaticky generovat faktury, distribuovat je mezi doručovatele a sestavovat optimální trasy bez zbytečného ježdění po městě. Řidič obdrží jasný seznam úkolů a firma získá historii objednávek a data pro analýzu. Je to řešení pro ty, kteří chtějí řídit doručení systémově, nikoliv sbírat objednávky přes chaty a vše držet v hlavě.",
+                "challenges": [
+                    {
+                        "p": "Objednávky přicházejí chaoticky v chatech a ztrázejí se",
+                        "s": "Strukturovaný příjem objednávek přes bota, všechny požadavky jsou shromažďovány v jednom formátu bez ruční korespondence."
+                    },
+                    {
+                        "p": "Nemožné předem pochopit objem objednávek na den",
+                        "s": "Systematizace objednávek podle dnů v týdnu s možností akumulace a plánování předem."
+                    },
+                    {
+                        "p": "Manuální předávání objednávek doručovatelům",
+                        "s": "Automatické odesílání objednávek řidičům ve správný okamžik, bez kopírování a přeposílání."
+                    },
+                    {
+                        "p": "Absence jasného akčního plánu pro den doručení",
+                        "s": "Vestavěný časovač a odložené odesílání, umožňující připravit pracovní plán předem."
+                    },
+                    {
+                        "p": "Chyby při shromažďování objednávek pro řidiče",
+                        "s": "Automatické generování faktur se seznamem potřebného zboží pro konkrétního doručovatele."
+                    },
+                    {
+                        "p": "Řidiči ztrácejí čas chaotickým pohybem po městě",
+                        "s": "Optimalizace trasy podle geolokací, objednávky jsou sestaveny v logickém pořadí."
+                    },
+                    {
+                        "p": "Žádná kontrola nad plněním objednávek řidičem",
+                        "s": "Vestavěný seznam úkolů, každá objednávka je zaznamenána jako splněná."
+                    },
+                    {
+                        "p": "Nemožné analyzovat minulé objednávky a vytížení",
+                        "s": "Ukládání historie objednávek pro následnou analýzu a manažerská rozhodnutí."
+                    },
+                    {
+                        "p": "Obtížné provádění opakovaných prodejů a oznámení klientům",
+                        "s": "Funkce reklamního a informačního rozesílání na základnu klientů."
+                    },
+                    {
+                        "p": "Flexibilita sortimentu je omezena manuální správou",
+                        "s": "Flexibilní nastavení produktů a struktur uvnitř bota bez neustálého vylepšování."
+                    }
+                ]
+            }
+        ]
+    },
+    "advantages": {
+        "tag": "Proč my",
+        "title": "Důvody, proč s námi spolupracovat",
+        "items": [
+            {
+                "title": "Rychlý vývoj",
+                "desc": "MVP spouštíme za méně než týden. Agile přístup nám umožňuje rychle se přizpůsobit změnám."
+            },
+            {
+                "title": "Transparentní komunikace",
+                "desc": "Denní aktualizace, neustálý kontakt s námi ve všech fázích vývoje."
+            },
+            {
+                "title": "Mezinárodní zkušenost",
+                "desc": "Spolupracujeme s týmy a klienty z Evropy, Izraele a zemí SNS. Rozumíme rozdílům v trzích, mentalitě a očekáváních uživatelů — a zohledňujeme to v designu, logice produktu a komunikaci."
+            },
+            {
+                "title": "Pro koho se hodíme",
+                "desc": "• Malé a střední podniky\n• Startupy ve fázi MVP\n• Firmy, které potřebují rychle spustit a otestovat řešení\n• Ti, kteří chtějí automatizovat procesy, nikoliv jen hezký web bez funkce"
+            },
+            {
+                "title": "Pro koho se nehodíme",
+                "desc": "• Korporace s dlouhými tendry a složitou byrokracií\n• Projekty bez jasného rozpočtu a termínů\n• Ti, kteří potřebují design pouze „pro formu“"
+            }
+        ]
+    },
+    "process": {
+        "tag": "Proces",
+        "title": "Jak pracujeme",
+        "steps": [
+            {
+                "title": "Konzultace",
+                "desc": "Prodiskutujeme váš nápad, cíle a požadavky. Formujeme vizi produktu."
+            },
+            {
+                "title": "Analytika",
+                "desc": "Průzkum trhu, konkurence a cílového publika. Příprava zadání."
+            },
+            {
+                "title": "Design",
+                "desc": "Vytváření prototypů a UI/UX designu. Schvalování každé obrazovky"
+            },
+            {
+                "title": "Vývoj",
+                "desc": "Psaní čistého kódu, provádění code review a testování."
+            },
+            {
+                "title": "Spuštění",
+                "desc": "Nasazení projektu, nastavení analytiky a monitoringu."
+            },
+            {
+                "title": "Podpora",
+                "desc": "Rozvoj produktu, přidávání nových funkcí a optimalizace."
+            }
+        ]
+    },
+    "testimonials": {
+        "tag": "Recenze",
+        "title": "Co říkají klienti",
+        "trust": "Důvěřují nám",
+        "items": [
+            {
+                "quote": "Tým předčil všechna naše očekávání. Projekt byl dokončen včas a výsledek předčil naše KPI o 200%.",
+                "author": "Azizbek Rahimov",
+                "role": "CEO, KAY-KAY"
+            },
+            {
+                "quote": "Profesionální přístup ke každému detailu. Skvělá komunikace a ochota vyjít vstříc. Doporučuji!",
+                "author": "Nigora Saidova",
+                "role": "Product Manager, Amadeus"
+            },
+            {
+                "quote": "Třetí projekt s tímto týmem. Vždy kvalita, vždy včas. Spolehliví partneři pro dlouhodobou spolupráci.",
+                "author": "Shoxrux Karimov",
+                "role": "Founder, SOLOD-EXPO"
+            }
+        ]
+    },
+    "cta": {
+        "title": "Jste připraveni probrat ",
+        "titleSpan": "váš projekt",
+        "subtitle": "Odpovězte na několik otázek — ukážeme vám orientační cenu a termíny. Nezávazně.",
+        "steps": {
+            "step1": {
+                "question": "Co chcete udělat?",
+                "subtitle": "Můžete zvolit „nejsem si jist“ — pomůžeme vám určit formát.",
+                "options": {
+                    "site": "Web",
+                    "app": "Aplikace",
+                    "bot": "Bot",
+                    "automation": "Automatizace",
+                    "notSure": "Nejsem si jist / potřebuji konzultaci"
+                }
+            },
+            "step2": {
+                "question": "Proč projekt?",
+                "subtitle": "Vyberte hlavní úkol — detaily upřesníme později.",
+                "options": {
+                    "mvp": "MVP",
+                    "sales": "Prodej",
+                    "internal": "Vnitřní nástroj",
+                    "support": "Zákaznická podpora",
+                    "scaling": "Škálování"
+                }
+            },
+            "step3": {
+                "question": "Odhadovaný rozsah",
+                "subtitle": "Pokud váháte, zvolte střední variantu.",
+                "options": {
+                    "simple": "Jednoduchý (landing / základní bot)",
+                    "medium": "Střední",
+                    "complex": "Složitý / vlastní"
+                }
+            },
+            "step4": {
+                "question": "Rozpočet",
+                "subtitle": "Rozpočet nám pomáhá pochopit vaše očekávání a navrhnout optimální variantu.",
+                "options": {
+                    "under500": "do €500",
+                    "500-1000": "€500-1000",
+                    "1000-3000": "€1,000–3,000",
+                    "3000-7000": "€3,000–7,000",
+                    "dontKnow": "zatím nevím"
+                }
+            },
+            "step5": {
+                "question": "Termín",
+                "subtitle": "Urgentní projekty vyžadují vyhrazený tým.",
+                "options": {
+                    "urgent": "urgentní",
+                    "1-2months": "1–2 měsíce",
+                    "noDeadline": "žádný přísný termín"
+                }
+            },
+            "step6": {
+                "question": "Kontaktní údaje",
+                "name": "Jméno",
+                "namePlaceholder": "Vaše jméno",
+                "email": "Email",
+                "emailPlaceholder": "example@mail.com",
+                "ctaTitle": "Zanechte kontakt — upřesníme detaily a navrhneme optimální variantu realizace."
+            }
+        },
+        "result": {
+            "title": "Výsledek výpočtu",
+            "estimation": "Odhad projektu",
+            "timeline": "Termín realizace",
+            "weeks": "týdnů",
+            "weeksRange": "{{min}}–{{max}} {{unit}}",
+            "priceRange": "{{min}} – {{max}} €",
+            "disclaimer": "Odhad je vytvořen na základě vašich odpovědí a odráží typický rozsah prací pro podobné projekty.",
+            "toContact": "Přejít k diskusi",
+            "liveEstimate": "Živý odhad"
+        },
+        "calculating": "Analyzujeme parametry...",
+        "next": "Další",
+        "back": "Zpět",
+        "submit": "Odeslat",
+        "response": "Obvykle odpovídáme do 24 hodin",
+        "toastTitle": "Žádost odeslána!",
+        "toastDesc": "Brzy vás budeme kontaktovat."
+    },
+    "itpark": {
+        "tag": "Rezident",
+        "title": "Rezident IT Park Uzbekistan",
+        "desc": "In Time je oficiálním rezidentem technologického parku softwarových produktů a informačních technologií (IT Park). To potvrzuje náš status spolehlivého IT partnera, který splňuje mezinárodní standardy kvality a transparentnosti podnikání.",
+        "button": "Zobrazit certifikát",
+        "status": "Oficiální status",
+        "quality": "Standardy kvality",
+        "clickToEnlarge": "Kliknutím zvětšíte",
+        "verified": "Ověřeno",
+        "residentYear": "Rezident 2025",
+        "visitWebsite": "Navštívit web",
+        "websiteDesc": "Dozvědět se více o IT Parku a programu Outsourcing v Uzbekistánu."
+    },
+    "footer": {
+        "desc": "Vytváříme digitální produkty, které pomáhají firmám růst",
+        "services": "Služby",
+        "company": "Firma",
+        "social": "Sociální sítě",
+        "blog": "Blog",
+        "tvorbaWebu": "Tvorba webů",
+        "cenaWebu": "Cena webu",
+        "vyvojAplikaci": "Vývoj aplikací",
+        "crm": "CRM",
+        "chatbots": "Chatboti",
+        "copy": "© 2024 In Time. Všechna práva vyhrazena.",
+        "privacy": "Zásady ochrany osobních údajů",
+        "terms": "Podmínky použití"
+    },
+    "common": {
+        "back": "Zpět k projektům",
+        "step": "Krok",
+        "done": "Hotovo"
+    },
+    "caseDetails": {
+        "notFound": "Projekt nenalezen",
+        "backToCases": "Zpět k projektům",
+        "analysis": "Rozbor projektu",
+        "concept": "Koncept produktu",
+        "specs": "Vlastnosti",
+        "category": "Obor",
+        "result": "Výsledek",
+        "security": "Bezpečnost",
+        "tools": "Nástroje",
+        "challengesTitle": "Problém → Řešení",
+        "challengesDesc": "Klíčové výzvy projektu a to, jak jsme je transformovali do efektivních nástrojů řízení.",
+        "problem": "Problém",
+        "solution": "Naše řešení",
+        "interface": "Rozhraní systému",
+        "interfaceDesc": "Vizualizace pracovních procesů",
+        "ctaTitle": "Jste připraveni digitalizovat svůj podnik?",
+        "ctaDesc": "Vytváříme víc než jen aplikace – budujeme nástroje pro exponenciální růst. Pojďme probrat, které procesy ve vaší společnosti potřebují automatizaci již dnes.",
+        "ctaPrimary": "Konzultace zdarma",
+        "ctaSecondary": "Zobrazit další projekty"
+    },
+    "pages": {
+        "kontakt": {
+            "title": "Kontakt",
+            "intro": "Napište nám a získejte cenovou nabídku na míru. Odpovídáme obvykle do 24 hodin.",
+            "labelName": "Jméno *",
+            "labelEmail": "E-mail *",
+            "labelPhone": "Telefon",
+            "labelProjectUrl": "URL projektu",
+            "labelBudget": "Rozpočet *",
+            "labelDescription": "Krátký popis projektu",
+            "placeholderName": "Vaše jméno",
+            "placeholderEmail": "example@firma.cz",
+            "placeholderPhone": "+420 …",
+            "placeholderBudget": "např. 1 000–3 000 €",
+            "placeholderDescription": "Co potřebujete? Web, aplikace, automatizace…",
+            "submit": "Získat cenovou nabídku",
+            "toastSuccess": "Žádost odeslána!",
+            "toastSuccessDesc": "Brzy vás budeme kontaktovat.",
+            "toastError": "Chyba",
+            "toastErrorDesc": "Zkuste to prosím znovu."
+        },
+        "tvorbaWebovychStranek": {
+            "h1": "Tvorba webových stránek na míru pro firmy",
+            "intro": "Potřebujete profesionální web, který přivede zákazníky a zviditelní vaši firmu? Vytváříme weby na míru pro malé a střední podniky — od jednoduchých prezentací po e-shopy a landing page s jasnou strukturou a moderním designem.",
+            "whyTitle": "Proč si vybrat nás pro tvorbu webu",
+            "whyP1": "Nejsme „továrna na šablony“. Každý web navrhujeme s ohledem na vaše cíle, cílovou skupinu a rozpočet. Spolupracujeme agilně: rychle iterujeme, nasloucháme zpětné vazbě a dodáváme v dohodnutých termínech. Pro firmy v Česku, na Slovensku i v zahraničí máme zkušenost s lokálními i mezinárodními projekty.",
+            "why1": "Rychlý vývoj — MVP nebo první verzi webu dokážeme spustit v řádu týdnů.",
+            "why2": "Transparentní komunikace — pravidelné aktualizace a přímý kontakt po celou dobu vývoje.",
+            "why3": "Technologie šetrné k SEO a výkonu — rychlé načítání, sémantická struktura, připravenost na vyhledávače.",
+            "processTitle": "Jak probíhá tvorba webových stránek",
+            "processP": "Postupujeme v logických krocích: nejdříve konzultace a sběr požadavků, poté návrh struktury a designu, schválení a teprve pak vývoj. Po spuštění nabízíme podporu a údržbu. Tím minimalizujeme riziko nedorozumění a zbytečných úprav na poslední chvíli.",
+            "process1": "Konzultace — probereme účel webu, cílovou skupinu a rozpočet.",
+            "process2": "Analytika a struktura — návrh stránek, sekcí a klíčových funkcí.",
+            "process3": "Design — návrh vzhledu (mockupy), schválení s vámi.",
+            "process4": "Vývoj — kódování, integrace obsahu, testování.",
+            "process5": "Spuštění — nasazení na hosting, nastavení domény a základní SEO.",
+            "process6": "Podpora — údržba, aktualizace a rozšíření podle potřeby.",
+            "typesTitle": "Typy webů, které vytváříme",
+            "typesP": "Rozumíme různým potřebám firem. Podle vašeho oboru a cíle navrhneme vhodný typ webu a rozsah prací.",
+            "type1Title": "Firemní web a prezentace",
+            "type1Desc": "Vícestránkový web s informacemi o firmě, službách, referencích a kontaktu. Ideální pro B2B i B2C společnosti, které chtějí důvěryhodnou online vizitku.",
+            "type2Title": "Landing page",
+            "type2Desc": "Jednostránkový web zaměřený na jeden produkt, akci nebo kampaň. Optimalizovaný pro konverze a reklamu (Google, sociální sítě).",
+            "type3Title": "Portfolio a osobní stránky",
+            "type3Desc": "Prezentace prací, služeb nebo osobní značky. Čistý design a důraz na obsah a doporučení.",
+            "type4Title": "E-shop a katalog",
+            "type4Desc": "Prodejní nebo katalogové weby s košíkem, platební bránou a správou produktů. Připravíme základ pro prodej online.",
+            "pricesTitle": "Ceny a balíčky tvorby webu",
+            "pricesP": "Cena webu závisí na rozsahu: počet stránek, design na míru, integrace (formuláře, CRM, e-shop). Nabízíme jak fixní balíčky pro typické potřeby, tak individuální cenové nabídky. Na stránce Cena webu najdete orientační tabulku a kalkulačku — nebo nám napište a připravíme nabídku na míru.",
+            "pricesCta": "Zjistit cenu webu",
+            "casesTitle": "Příklady projektů",
+            "casesP": "Realizovali jsme weby, aplikace a automatizace pro firmy z různých oborů — od distribuce a výroby po služby a e-commerce. Podívejte se na naše projekty a jak jsme pomohli klientům zjednodušit procesy a zvýšit efektivitu.",
+            "casesCta": "Všechny projekty",
+            "faqTitle": "Časté dotazy k tvorbě webů",
+            "faq1q": "Jak dlouho trvá vytvoření webu?",
+            "faq1a": "Jednoduchý firemní web nebo landing page zvládneme v řádu 2–4 týdnů. Složitější projekty (e-shop, více jazykových verzí) obvykle 1–3 měsíce. Konkrétní termín upřesníme po projednání rozsahu.",
+            "faq2q": "Potřebuji e-shop — co všechno to zahrnuje?",
+            "faq2a": "E-shop zahrnuje katalog produktů, košík, platební bránu a základní administraci. Můžeme integrovat například Fakturoid, platební brány (GoPay, Stripe) a napojení na sklad. Rozsah a cenu navrhneme podle vašich požadavků.",
+            "faq3q": "Budu moci web sám upravovat?",
+            "faq3a": "Ano. Standardně předáváme weby s jednoduchou správou obsahu (CMS) nebo dokumentací, jak měnit texty a obrázky. Pro složitější úpravy nabízíme údržbu a rozšíření na zakázku.",
+            "faq4q": "Zajistíte i hosting a doménu?",
+            "faq4a": "Můžeme doporučit hosting a pomoci s nastavením domény a SSL. Nasazení na váš stávající hosting je také možné.",
+            "ctaTitle": "Chcete web na míru?",
+            "ctaP": "Popište nám váš projekt — připravíme cenovou nabídku a navrhneme další kroky. Odpovídáme obvykle do 24 hodin.",
+            "ctaBtn": "Získat cenovou nabídku"
+        },
+        "cenaWebu": {
+            "h1": "Cena tvorby webu — kolik stojí web",
+            "intro": "Orientační ceny a balíčky pro tvorbu webových stránek. Konkrétní nabídku připravíme podle rozsahu a požadavků.",
+            "packagesTitle": "Balíčky tvorby webu",
+            "tablePackage": "Balíček",
+            "tablePrice": "Orientační cena",
+            "tableIncluded": "Co je zahrnuto",
+            "pkg1Name": "Landing / jednoduchý web",
+            "pkg1Price": "od 700 €",
+            "pkg1Desc": "Jednostránkový web nebo jednoduchá prezentace (až 5 stránek).",
+            "pkg2Name": "Firemní web",
+            "pkg2Price": "1 000 – 3 000 €",
+            "pkg2Desc": "Vícestránkový firemní web s CMS a rozšířenými sekcemi.",
+            "pkg3Name": "E-shop / složitý web",
+            "pkg3Price": "od 3 000 €",
+            "pkg3Desc": "E-shop, katalog nebo složitější web s integracemi.",
+            "feat1": "Responzivní design",
+            "feat2": "Formulář / kontakt",
+            "feat3": "Základní SEO",
+            "feat4": "Nasazení na hosting",
+            "feat5": "Vše z balíku Landing",
+            "feat6": "Správa obsahu (CMS)",
+            "feat7": "Více sekcí a podstránek",
+            "feat8": "Integrace formulářů / newsletter",
+            "feat9": "Vše z firemního webu",
+            "feat10": "Košík a platby",
+            "feat11": "Správa produktů",
+            "feat12": "Integrace (sklad, účetnictví)",
+            "includedTitle": "Co v ceně obvykle zahrnujeme",
+            "included1": "Responzivní design (mobil, tablet, desktop)",
+            "included2": "Základní SEO (meta tagy, struktura)",
+            "included3": "Rychlé načítání a moderní technický základ",
+            "included4": "Nasazení a nastavení domény/hostingu",
+            "included5": "Krátká instruktáž k úpravám (podle balíčku)",
+            "extraTitle": "Doplňkové možnosti",
+            "extra1Name": "Design na míru (logo, branding)",
+            "extra1From": "od 300 €",
+            "extra2Name": "Vícejazyčná verze",
+            "extra2From": "od 200 € / jazyk",
+            "extra3Name": "Integrace CRM / e-mail",
+            "extra3From": "od 150 €",
+            "extra4Name": "Pokročilé SEO (audit, optimalizace)",
+            "extra4From": "od 250 €",
+            "calcTitle": "Chcete odhad na míru?",
+            "calcP": "Vyplňte krátký dotazník na hlavní stránce a získejte živý odhad ceny a termínu.",
+            "calcBtn": "Spustit kalkulačku",
+            "keywords": "Klíčová slova: cena tvorby webu, kolik stojí web, tvorba webových stránek cena."
+        },
+        "crm": {
+            "h1": "CRM systémy pro firmy — na míru i integrace",
+            "intro": "Pomáháme firmám zavádět a propojovat CRM: od výběru vhodného řešení přes integraci s webem a e-shopem až po vlastní moduly a automatizace prodejního procesu.",
+            "whyTitle": "Proč CRM pro B2B",
+            "whyP": "Centralizovaná evidence kontaktů, obchodní pipeline a historie komunikace šetří čas a zvyšuje konverze. Pro B2B společnosti doporučujeme CRM přizpůsobit obchodním procesům — ne naopak. Navrhneme strukturu záznamů, fáze obchodu a reporty tak, aby odpovídaly vaší praxi.",
+            "card1Title": "Jednotná databáze kontaktů",
+            "card1Desc": "Všichni v týmu vidí stejné údaje o zákaznících a obchodech.",
+            "card2Title": "Reporty a předpovědi",
+            "card2Desc": "Přehled pipeline, výkon obchodníků a odhady tržeb.",
+            "card3Title": "Automatizace kroků",
+            "card3Desc": "Úkoly, e-maily a připomínky podle fáze obchodu.",
+            "card4Title": "Bezpečnost a přístupy",
+            "card4Desc": "Role a oprávnění podle oddělení a odpovědnosti.",
+            "offerTitle": "Co nabízíme",
+            "offer1": "Konzultace a výběr CRM (včetně cloud řešení typu Pipedrive, HubSpot, vlastní systém).",
+            "offer2": "Integrace CRM s webem, e-shopem a e-mailovými nástroji — formuláře, leady, synchronizace.",
+            "offer3": "Vlastní moduly a rozšíření — reporty, workflow, napojení na účetnictví a sklad.",
+            "offer4": "Školení a dokumentace pro tým.",
+            "caseTitle": "Příklad z praxe",
+            "caseP1": "Pro distribuční firmu jsme propojili vlastní operační systém (E-Agent) s vedením objednávek a zákazníků. Obchodníci měli přehled o stavu objednávek a skladu v reálném čase; vedení získalo reporty o výkonu a tržbách bez manuálního exportu z více systémů. Výsledek: kontrola 100 % objednávek a zkrácení času na administraci.",
+            "caseP2": "Podobné integrace připravujeme i pro menší firmy — např. propojení webového formuláře s CRM a e-mailem.",
+            "ctaTitle": "Chcete CRM na míru nebo integraci?",
+            "ctaP": "Popište nám vaše obchodní procesy a stávající nástroje — navrhneme řešení a cenovou nabídku.",
+            "ctaBtn": "Získat cenovou nabídku"
+        },
+        "chatbots": {
+            "h1": "Chatboti pro firmy — automatizace komunikace a prodeje",
+            "intro": "Chytré boty pro Telegram, WhatsApp a webové chaty pomáhají firmám zrychlit odpovědi zákazníkům, sbírat objednávky a odlehčit operativu. Navrhujeme a vyvíjíme chatboty na míru pro B2B i B2C.",
+            "whyTitle": "Proč chatboti v B2B",
+            "whyP": "Firmy využívají chatboty nejen pro zákaznickou podporu, ale i pro přijímání objednávek, sběr požadavků a notifikace. Na jednom místě — v chatu — zákazník zadá požadavek, bot ověří dostupnost a předá data do vašeho systému. Manažeři a obchodníci pak pracují jen s hotovými leady a objednávkami, místo aby přepisovali zprávy z mnoha kanálů.",
+            "card1Title": "24/7 první kontakt",
+            "card1Desc": "Bot odpovídá na časté dotazy a sbírá údaje i mimo pracovní dobu.",
+            "card2Title": "Strukturované objednávky",
+            "card2Desc": "Místo chaosu v chatu — formulářové kroky a validace v bótovi.",
+            "card3Title": "Měřitelné výsledky",
+            "card3Desc": "Statistiky konverzí, objednávek a úspora času týmu.",
+            "card4Title": "Rychlé nasazení",
+            "card4Desc": "Jednoduché scénáře spustíme v řádu týdnů.",
+            "whereTitle": "Kde chatboty nasazujeme",
+            "where1": "Telegram — objednávky, notifikace, dotazníky, interní nástroje pro týmy.",
+            "where2": "WhatsApp — komunikace se zákazníky a partnery (v souladu s API politikou).",
+            "where3": "Webový chat — widget na webu pro první kontakt a sběr leadů.",
+            "caseTitle": "Kazuistika: výsledky v číslech",
+            "caseP": "Pro společnost s doručováním jsme vyvinuli Telegram bota pro příjem objednávek. Zákazníci vybírali produkty a termín doručení přímo v chatu; řidiči dostávali sestavené faktury a optimální trasy. Výsledek: přes 1 500 aktivních uživatelů, pokles chyb v objednávkách a úspora několika hodin denně na administraci. Podobné boty dodáváme pro e-commerce, služby a interní procesy.",
+            "ctaTitle": "Chcete chatbot na míru?",
+            "ctaP": "Popište nám scénář — kdo bude s botem komunikovat a jaké výstupy potřebujete. Připravíme nabídku a odhad ceny.",
+            "ctaBtn": "Získat cenovou nabídku"
+        },
+        "vyvojAplikaci": {
+            "h1": "Vývoj webových aplikací — technický přístup",
+            "intro": "Pro firmy a startupy vyvíjíme webové aplikace od MVP po plnohodnotné produkty: interní nástroje, zákaznické portály, administrace a integrace s externími systémy. Důraz klademe na čistý kód, škálovatelnost a bezpečnost.",
+            "stackTitle": "Technologický stack",
+            "stackP": "Používáme ověřené technologie vhodné pro rychlý vývoj i dlouhodobou údržbu. Frontend: React, TypeScript, Vite. Backend podle potřeby: Node.js, nebo integrace s vaším stávajícím API. Databáze: PostgreSQL, MongoDB. Pro mobilní verze volíme responzivní web nebo PWA; pro nativní aplikace zvážíme React Native nebo doporučení partnera.",
+            "stack1": "Frontend: React, TypeScript, Tailwind CSS, state management dle složitosti.",
+            "stack2": "Backend / API: Node.js, REST a GraphQL, integrace s třetími stranami.",
+            "stack3": "Databáze: PostgreSQL, MongoDB, Redis pro cache a fronty.",
+            "stack4": "DevOps: Git, CI/CD, kontejnery (Docker), nasazení na cloud (AWS, Vercel, apod.).",
+            "integrateTitle": "Integrace",
+            "integrateP": "Webové aplikace často potřebují propojení s CRM, účetnictvím, e-shopem nebo skladovým systémem. Realizujeme integrace přes REST API, webhooky a připravené konektory (např. Fakturoid, GoPay, platební brány, e-mailové služby). Zajistíme autentizaci (OAuth, JWT), synchronizaci dat a zpracování chyb.",
+            "securityTitle": "Bezpečnost a podpora",
+            "securityBlockTitle": "Bezpečnost",
+            "securityBlockP": "HTTPS, ochrana proti běžným útokům (XSS, CSRF), bezpečné ukládání hesel a citlivých dat. Respektujeme zásady ochrany osobních údajů (GDPR) a doporučíme vhodná opatření pro váš use case.",
+            "supportBlockTitle": "Podpora po spuštění",
+            "supportBlockP": "Po předání projektu nabízíme údržbu, opravy chyb a rozšíření funkcí. Dokumentace kódu a krátká předávka zajišťují hladký přechod na váš tým nebo dlouhodobou spolupráci s námi.",
+            "ctaTitle": "Máte nápad na webovou aplikaci?",
+            "ctaP": "Popište požadavky a stávající systémy — připravíme technický návrh a cenovou nabídku.",
+            "ctaBtn": "Konzultace zdarma"
+        },
+        "blog": {
+            "title": "Blog",
+            "intro": "Tipy k tvorbě webů, vývoji aplikací, CRM a automatizaci pro firmy.",
+            "backToBlog": "Zpět na blog",
+            "notFound": "Článek nenalezen",
+            "posts": {
+                "kolik-stoji-tvorba-webu": { "title": "Kolik stojí tvorba webu v roce 2025", "excerpt": "Orientační ceny za firemní weby, landing page a e-shopy. Co ovlivňuje rozpočet a jak získat nabídku na míru.", "body": "Cena webu závisí na rozsahu: jednoduchá landing page vyjde řádově na stovky eur, firemní web s několika sekcemi na tisíc až tři tisíce, e-shop a složitější projekty od tří tisíc výše. Důležité je definovat počet stránek, potřebu CMS, integrace (formuláře, platební brána) a zda chcete design na míru. Doporučujeme požádat o cenovou nabídku s konkrétním popisem — většina studií ji připraví zdarma.", "category": "Tvorba webu" },
+                "vyhledavani-firemniho-webu-seo": { "title": "Jak dostat firemní web do vyhledávání (SEO základy)", "excerpt": "Základní kroky pro optimalizaci webu pro vyhledávače: struktura, klíčová slova, rychlost a obsah.", "body": "Základem je sémantická struktura (nadpisy H1–H6), unikátní meta popisky a titulky stránek. Rychlost načítání a mobilní zobrazení Google přímo hodnotí. Důležitý je kvalitní obsah odpovídající dotazům uživatelů — klíčová slova přirozeně v textech, ne jen v metadatech. Pravidelná aktualizace a interní odkazy pomáhají. Pro lokální firmy má smysl vyplnit údaje v Google Mé firmy.", "category": "SEO" },
+                "crm-pro-male-firmy": { "title": "CRM pro malé firmy: kdy má smysl a co vybrat", "excerpt": "Kdy investovat do CRM, jak vybrat systém a co očekávat od integrace s webem a e-mailem.", "body": "CRM má smysl, když máte víc než pár obchodních kontaktů a potřebujete přehled o stavu obchodů a komunikaci. Pro malé firmy často stačí cloud řešení (Pipedrive, HubSpot, atd.) s jednoduchou integrací na web — formuláře posílají leady přímo do CRM. Při výběru zvažte počet uživatelů, potřebu reportů a propojení s e-mailem a účetnictvím.", "category": "CRM" },
+                "telegram-bot-pro-obchod": { "title": "Telegram bot pro obchod a objednávky", "excerpt": "Případová studie: jak bot zjednodušil příjem objednávek a ušetřil hodiny administrace týdně.", "body": "V jednom z našich projektů firma přijímala objednávky přes WhatsApp a e-maily — chaos a chyby. Telegram bot s menu a strukturovanými kroky umožnil zákazníkům vybrat produkty a termín; řidiči dostali sestavené faktury a trasy. Výsledek: přes 1 500 aktivních uživatelů, výrazně méně chyb a úspora několika hodin denně. Podobné scénáře lze nasadit i pro B2B a služby.", "category": "Chatboti" },
+                "mvp-vyvoj-aplikace": { "title": "MVP vývoj aplikace — od nápadu k první verzi", "excerpt": "Proč začít s MVP, jak definovat rozsah a jak rychle otestovat produkt na trhu.", "body": "MVP (Minimum Viable Product) je nejmenší verze produktu, která ještě přináší hodnotu uživatelům a umožňuje ověřit hypotézy. Místo měsíců vývoje všech funkcí nejdříve spusťte jádro — jednu hlavní cestu uživatele. Zpětná vazba z reálného provozu pak určí další kroky. Doporučujeme časový rámec 4–12 týdnů a jasné KPI (počet uživatelů, konverze, spokojenost).", "category": "Vývoj" },
+                "integrace-webu-a-crm": { "title": "Integrace webu a CRM: formuláře, leady a automatizace", "excerpt": "Jak propojit webové formuláře s CRM a e-mailem, aby žádný lead nezůstal bez odpovědi.", "body": "Kontaktní a poptávkové formuláře na webu by měly zapisovat data přímo do CRM a ideálně spustit automatické potvrzení e-mailem a notifikaci obchodníkovi. Realizuje se to přes API nebo webhooky — podle zvoleného CRM (Pipedrive, HubSpot, vlastní). Doplňkově lze napojit newsletter a e-mailové kampaně. Cíl: žádný lead nesmí zůstat bez odpovědi déle než pár hodin.", "category": "Integrace" },
+                "responzivni-web-pro-firmy": { "title": "Proč má mít firemní web responzivní design", "excerpt": "Většina návštěvníků přijde z mobilu. Jak na rychlý a přehledný web na všech zařízeních.", "body": "Většina vyhledávání a návštěv webů dnes probíhá na mobilu. Responzivní web se přizpůsobí šířce obrazovky — jeden zdroj obsahu, různé rozložení. Google upřednostňuje mobilně přívětivé stránky. Důležité je také rychlé načítání (optimalizace obrázků, kódu) a čitelnost bez nutnosti přibližování. Při tvorbě nového webu responzivitu vždy požadujte.", "category": "Tvorba webu" },
+                "bezpecnost-webovych-aplikaci": { "title": "Základy bezpečnosti webových aplikací pro firmy", "excerpt": "HTTPS, ochrana dat, hesla a co požadovat od dodavatele při vývoji aplikace.", "body": "Základ je HTTPS a aktuální certifikát. Hesla musí být ukládána pouze v hashované podobě (např. bcrypt), citlivá data šifrována. Ochrana proti XSS a CSRF patří do standardu. Při výběru dodavatele se ptejte na zpracování osobních údajů (GDPR), zálohy a zotavení po havárii. Dokumentace bezpečnostních opatření by měla být součástí předání projektu.", "category": "Bezpečnost" }
+            }
+        },
+        "oNas": {
+            "h1": "O nás",
+            "intro": "Jsme digitální studio zaměřené na malé a střední firmy. Vytváříme weby, aplikace a automatizace, které šetří čas a pomáhají růst.",
+            "whyTitle": "Proč s námi spolupracovat",
+            "why1": "Rezident IT Park Uzbekistan — potvrzené standardy kvality a transparentnosti.",
+            "why2": "Mezinárodní zkušenost — projekty v Česku, na Slovensku, v Izraeli a zemích SNS.",
+            "why3": "Rychlý vývoj a jasná komunikace — pravidelné aktualizace a dodržení termínů.",
+            "teamTitle": "Tým",
+            "member1Name": "Bohdan Rassovskiy",
+            "member1Role": "Founder & Tech Lead",
+            "member1Bio": "Vede technický tým a konzultace s klienty. Zkušenosti z mezinárodních projektů (Evropa, Izrael, SNS). Zaměření na webové aplikace a automatizace.",
+            "member2Name": "In Time Tým",
+            "member2Role": "Vývoj a design",
+            "member2Bio": "Agilní tým vývojářů a designerů. Společně dodáváme weby, aplikace a chatboty v dohodnutých termínech s důrazem na kvalitu kódu a použitelnost.",
+            "ctaTitle": "Chcete nás poznat blíž?",
+            "ctaP": "Napište nám nebo si domluvte krátkou konzultaci — rádi představíme naši práci a postupy.",
+            "ctaBtn": "Kontakt"
+        }
+    }
+}
